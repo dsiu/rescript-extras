@@ -6,11 +6,11 @@
   ],
   "package-specs": [
     {
-      "module": "commonjs",
+      "module": "esmodule",
       "in-source": true
     }
   ],
-  "suffix": ".bs.js",
+  "suffix": ".res.mjs",
   "dependencies": ["rescript-schema"],
   "compiler-flags": [],
   "gentypeconfig": {
