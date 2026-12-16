@@ -9,9 +9,9 @@
   ],
   "main": "index.js",
   "scripts": {
-    "test": "node tests/TestSuite.bs.js",
-    "test:local": "NODE_ENV=development node tests/TestSuite.bs.js",
-    "test:watch": "nodemon --exec \"NODE_ENV=development node\" tests/TestSuite.bs.js",
+    "test": "node tests/TestSuite.res.mjs",
+    "test:local": "NODE_ENV=development node tests/TestSuite.res.mjs",
+    "test:watch": "nodemon --exec \"NODE_ENV=development node\" tests/TestSuite.res.mjs",
     "res:build": "rescript build ",
     "res:dev": "rescript build -w",
     "res:clean": "rescript clean"
